@@ -1,4 +1,4 @@
-# Welcome to the DevCV wiki!
+# Welcome to the DevCV 👋!
 
 DevCV will be an open-source CV builder for web developers, with which you can easily and simply create a promising CV.
 
